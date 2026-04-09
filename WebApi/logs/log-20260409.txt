@@ -1,0 +1,459 @@
+2026-04-09 16:06:29.711 +05:00 [INF] Now listening on: http://localhost:5198
+2026-04-09 16:06:29.763 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-09 16:06:29.765 +05:00 [INF] Hosting environment: Development
+2026-04-09 16:06:29.765 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi
+2026-04-09 16:06:47.441 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 16:06:47.483 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-09 16:06:47.489 +05:00 [INF] [GET] / — 20.3821ms | Status: 404
+2026-04-09 16:06:47.523 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 83.9734ms
+2026-04-09 16:06:47.527 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 16:08:41.164 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 16:08:41.178 +05:00 [INF] [GET] / — 4.5169ms | Status: 404
+2026-04-09 16:08:41.184 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 23.1034ms
+2026-04-09 16:08:41.191 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 16:08:49.169 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger - null null
+2026-04-09 16:08:49.177 +05:00 [INF] [GET] /swagger — 2.0614ms | Status: 301
+2026-04-09 16:08:49.179 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger - 301 0 null 10.3352ms
+2026-04-09 16:08:49.183 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 16:08:49.258 +05:00 [INF] [GET] /swagger/index.html — 68.6357ms | Status: 200
+2026-04-09 16:08:49.260 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 200 null text/html;charset=utf-8 77.022ms
+2026-04-09 16:08:49.277 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 16:08:49.280 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 16:08:49.281 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 16:08:49.281 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 16:08:49.281 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 16:08:49.293 +05:00 [INF] [GET] /swagger/index.js — 0.9329ms | Status: 200
+2026-04-09 16:08:49.297 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 200 null application/javascript;charset=utf-8 15.503ms
+2026-04-09 16:08:49.297 +05:00 [INF] [GET] /swagger/index.css — 13.2239ms | Status: 200
+2026-04-09 16:08:49.297 +05:00 [INF] [GET] /swagger/swagger-ui.css — 17.5225ms | Status: 200
+2026-04-09 16:08:49.305 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 200 152 text/css 24.6936ms
+2026-04-09 16:08:49.307 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 200 26248 text/css 29.7196ms
+2026-04-09 16:08:49.310 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 23.2682ms | Status: 200
+2026-04-09 16:08:49.310 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 21.471ms | Status: 200
+2026-04-09 16:08:49.316 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 200 416963 text/javascript 34.7735ms
+2026-04-09 16:08:49.314 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 200 76581 text/javascript 33.0214ms
+2026-04-09 16:08:49.475 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 16:08:49.498 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/favicon-32x32.png - null null
+2026-04-09 16:08:49.502 +05:00 [INF] [GET] /swagger/favicon-32x32.png — 1.8697ms | Status: 200
+2026-04-09 16:08:49.505 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/favicon-32x32.png - 200 628 image/png 7.4328ms
+2026-04-09 16:08:49.607 +05:00 [INF] [GET] /swagger/v1/swagger.json — 127.9852ms | Status: 200
+2026-04-09 16:08:49.610 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 134.692ms
+2026-04-09 17:50:00.965 +05:00 [INF] Application is shutting down...
+2026-04-09 17:50:10.844 +05:00 [INF] Now listening on: http://localhost:5198
+2026-04-09 17:50:10.881 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-09 17:50:10.884 +05:00 [INF] Hosting environment: Development
+2026-04-09 17:50:10.885 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi
+2026-04-09 17:50:14.206 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 17:50:14.240 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-09 17:50:14.245 +05:00 [INF] [GET] / — 17.2841ms | Status: 404
+2026-04-09 17:50:14.264 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 60.2128ms
+2026-04-09 17:50:14.274 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 17:50:22.931 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger - null null
+2026-04-09 17:50:22.940 +05:00 [INF] [GET] /swagger — 1.4836ms | Status: 301
+2026-04-09 17:50:22.945 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger - 301 0 null 14.4782ms
+2026-04-09 17:50:22.948 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 17:50:23.001 +05:00 [INF] [GET] /swagger/index.html — 51.3034ms | Status: 200
+2026-04-09 17:50:23.009 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 200 null text/html;charset=utf-8 60.7615ms
+2026-04-09 17:50:23.022 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 17:50:23.022 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 17:50:23.023 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 17:50:23.024 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 17:50:23.024 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 17:50:23.029 +05:00 [INF] [GET] /swagger/index.js — 0.5778ms | Status: 200
+2026-04-09 17:50:23.035 +05:00 [INF] [GET] /swagger/index.css — 8.1642ms | Status: 200
+2026-04-09 17:50:23.035 +05:00 [INF] [GET] /swagger/swagger-ui.css — 10.5751ms | Status: 200
+2026-04-09 17:50:23.041 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 200 null application/javascript;charset=utf-8 17.0021ms
+2026-04-09 17:50:23.042 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 200 152 text/css 19.1588ms
+2026-04-09 17:50:23.042 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 9.8844ms | Status: 200
+2026-04-09 17:50:23.042 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 200 26248 text/css 20.8105ms
+2026-04-09 17:50:23.045 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 6.6885ms | Status: 200
+2026-04-09 17:50:23.053 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 200 76581 text/javascript 29.6862ms
+2026-04-09 17:50:23.060 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 200 416963 text/javascript 36.0042ms
+2026-04-09 17:50:23.186 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 17:50:23.196 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/favicon-32x32.png - null null
+2026-04-09 17:50:23.199 +05:00 [INF] [GET] /swagger/favicon-32x32.png — 1.1816ms | Status: 200
+2026-04-09 17:50:23.201 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/favicon-32x32.png - 200 628 image/png 4.7339ms
+2026-04-09 17:50:23.303 +05:00 [INF] [GET] /swagger/v1/swagger.json — 110.6292ms | Status: 200
+2026-04-09 17:50:23.306 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 120.38ms
+2026-04-09 18:10:58.871 +05:00 [INF] Application is shutting down...
+2026-04-09 18:11:06.980 +05:00 [INF] Now listening on: http://localhost:5198
+2026-04-09 18:11:07.017 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-09 18:11:07.018 +05:00 [INF] Hosting environment: Development
+2026-04-09 18:11:07.019 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi
+2026-04-09 18:11:07.972 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 18:11:08.001 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-09 18:11:08.004 +05:00 [INF] [GET] / — 15.2385ms | Status: 404
+2026-04-09 18:11:08.024 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 53.3316ms
+2026-04-09 18:11:08.027 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 18:11:13.798 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 18:11:13.836 +05:00 [INF] [GET] /swagger/index.html — 35.4839ms | Status: 304
+2026-04-09 18:11:13.838 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 304 null null 40.649ms
+2026-04-09 18:11:13.852 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 18:11:13.852 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 18:11:13.853 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 18:11:13.853 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 18:11:13.853 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 18:11:13.858 +05:00 [INF] [GET] /swagger/index.js — 0.3502ms | Status: 304
+2026-04-09 18:11:13.859 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 304 null null 6.0569ms
+2026-04-09 18:11:13.863 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 6.4001ms | Status: 304
+2026-04-09 18:11:13.863 +05:00 [INF] [GET] /swagger/index.css — 8.5537ms | Status: 304
+2026-04-09 18:11:13.863 +05:00 [INF] [GET] /swagger/swagger-ui.css — 8.6353ms | Status: 304
+2026-04-09 18:11:13.863 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 7.9897ms | Status: 304
+2026-04-09 18:11:13.864 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 304 null null 10.9366ms
+2026-04-09 18:11:13.865 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 304 null null 12.5753ms
+2026-04-09 18:11:13.866 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 304 null null 14.1812ms
+2026-04-09 18:11:13.867 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 304 null null 13.8283ms
+2026-04-09 18:11:13.995 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 18:11:14.076 +05:00 [INF] [GET] /swagger/v1/swagger.json — 79.8019ms | Status: 200
+2026-04-09 18:11:14.078 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 83.2906ms
+2026-04-09 19:29:00.217 +05:00 [INF] Now listening on: http://localhost:5198
+2026-04-09 19:29:00.248 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-09 19:29:00.249 +05:00 [INF] Hosting environment: Development
+2026-04-09 19:29:00.250 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi
+2026-04-09 19:29:02.241 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 19:29:02.266 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-09 19:29:02.268 +05:00 [INF] [GET] / — 12.2607ms | Status: 404
+2026-04-09 19:29:02.285 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 45.055ms
+2026-04-09 19:29:02.288 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 19:29:07.023 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 19:29:07.061 +05:00 [INF] [GET] /swagger/index.html — 36.7195ms | Status: 304
+2026-04-09 19:29:07.064 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 304 null null 41.2572ms
+2026-04-09 19:29:07.079 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 19:29:07.080 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 19:29:07.081 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 19:29:07.081 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 19:29:07.081 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 19:29:07.088 +05:00 [INF] [GET] /swagger/index.js — 0.3905ms | Status: 304
+2026-04-09 19:29:07.090 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 304 null null 8.8316ms
+2026-04-09 19:29:07.092 +05:00 [INF] [GET] /swagger/swagger-ui.css — 9.3548ms | Status: 304
+2026-04-09 19:29:07.092 +05:00 [INF] [GET] /swagger/index.css — 8.6896ms | Status: 304
+2026-04-09 19:29:07.092 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 7.7315ms | Status: 304
+2026-04-09 19:29:07.093 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 6.4482ms | Status: 304
+2026-04-09 19:29:07.094 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 304 null null 14.0381ms
+2026-04-09 19:29:07.095 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 304 null null 14.5773ms
+2026-04-09 19:29:07.096 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 304 null null 14.6821ms
+2026-04-09 19:29:07.097 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 304 null null 15.8422ms
+2026-04-09 19:29:07.236 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 19:29:07.296 +05:00 [ERR] Хатогии истисноӣ: GET /swagger/v1/swagger.json
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Rooms/top-booked" for actions - WebApi.Controllers.RoomsController.TopBooked (WebApi), WebApi.Controllers.RoomsController.GetTopBooked (WebApi). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.IteratorSelectIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WebApi.Middleware.ExceptionMiddleWare.InvokeAsync(HttpContext context) in D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi\Middleware\ExceptionMiddleWare.cs:line 15
+2026-04-09 19:29:07.349 +05:00 [INF] [GET] /swagger/v1/swagger.json — 111.2106ms | Status: 500
+2026-04-09 19:29:07.351 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 500 null application/json; charset=utf-8 114.8277ms
+2026-04-09 19:32:08.965 +05:00 [INF] Application is shutting down...
+2026-04-09 19:32:14.251 +05:00 [INF] Now listening on: http://localhost:5198
+2026-04-09 19:32:14.288 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-09 19:32:14.289 +05:00 [INF] Hosting environment: Development
+2026-04-09 19:32:14.290 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi
+2026-04-09 19:32:18.493 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 19:32:18.554 +05:00 [INF] [GET] /swagger/index.html — 43.2258ms | Status: 304
+2026-04-09 19:32:18.572 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 304 null null 80.8425ms
+2026-04-09 19:32:18.586 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 19:32:18.586 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 19:32:18.586 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 19:32:18.586 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 19:32:18.586 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 19:32:18.593 +05:00 [INF] [GET] /swagger/index.js — 0.3925ms | Status: 304
+2026-04-09 19:32:18.596 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 304 null null 10.7618ms
+2026-04-09 19:32:18.599 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 6.6914ms | Status: 304
+2026-04-09 19:32:18.599 +05:00 [INF] [GET] /swagger/index.css — 9.1027ms | Status: 304
+2026-04-09 19:32:18.599 +05:00 [INF] [GET] /swagger/swagger-ui.css — 5.0958ms | Status: 304
+2026-04-09 19:32:18.600 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 11.3739ms | Status: 304
+2026-04-09 19:32:18.601 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 304 null null 15.5764ms
+2026-04-09 19:32:18.602 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 304 null null 16.4754ms
+2026-04-09 19:32:18.603 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 304 null null 18.0131ms
+2026-04-09 19:32:18.605 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 304 null null 19.2945ms
+2026-04-09 19:32:18.640 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 19:32:18.659 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/favicon-32x32.png - null null
+2026-04-09 19:32:18.661 +05:00 [INF] [GET] /swagger/favicon-32x32.png — 0.2451ms | Status: 304
+2026-04-09 19:32:18.662 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/favicon-32x32.png - 304 null null 2.5016ms
+2026-04-09 19:32:18.698 +05:00 [ERR] Хатогии истисноӣ: GET /swagger/v1/swagger.json
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Rooms/top-booked" for actions - WebApi.Controllers.RoomsController.TopBooked (WebApi), WebApi.Controllers.RoomsController.GetTopBooked (WebApi). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.IteratorSelectIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WebApi.Middleware.ExceptionMiddleWare.InvokeAsync(HttpContext context) in D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi\Middleware\ExceptionMiddleWare.cs:line 15
+2026-04-09 19:32:18.733 +05:00 [INF] [GET] /swagger/v1/swagger.json — 90.8212ms | Status: 500
+2026-04-09 19:32:18.735 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 500 null application/json; charset=utf-8 94.9369ms
+2026-04-09 19:32:19.726 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 19:32:19.728 +05:00 [INF] [GET] /swagger/index.html — 0.1839ms | Status: 304
+2026-04-09 19:32:19.729 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 304 null null 2.8573ms
+2026-04-09 19:32:19.746 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 19:32:19.746 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 19:32:19.746 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 19:32:19.747 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 19:32:19.747 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 19:32:19.748 +05:00 [INF] [GET] /swagger/swagger-ui.css — 0.1701ms | Status: 304
+2026-04-09 19:32:19.749 +05:00 [INF] [GET] /swagger/index.css — 0.0848ms | Status: 304
+2026-04-09 19:32:19.750 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 0.1285ms | Status: 304
+2026-04-09 19:32:19.752 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 0.0855ms | Status: 304
+2026-04-09 19:32:19.753 +05:00 [INF] [GET] /swagger/index.js — 0.2422ms | Status: 304
+2026-04-09 19:32:19.754 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 304 null null 8.1791ms
+2026-04-09 19:32:19.755 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 304 null null 8.7152ms
+2026-04-09 19:32:19.756 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 304 null null 9.4244ms
+2026-04-09 19:32:19.757 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 304 null null 10.4823ms
+2026-04-09 19:32:19.758 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 304 null null 11.3385ms
+2026-04-09 19:32:19.787 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 19:32:19.793 +05:00 [ERR] Хатогии истисноӣ: GET /swagger/v1/swagger.json
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Rooms/top-booked" for actions - WebApi.Controllers.RoomsController.TopBooked (WebApi), WebApi.Controllers.RoomsController.GetTopBooked (WebApi). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.IteratorSelectIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WebApi.Middleware.ExceptionMiddleWare.InvokeAsync(HttpContext context) in D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi\Middleware\ExceptionMiddleWare.cs:line 15
+2026-04-09 19:32:19.796 +05:00 [INF] [GET] /swagger/v1/swagger.json — 7.3976ms | Status: 500
+2026-04-09 19:32:19.797 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 500 null application/json; charset=utf-8 10.1073ms
+2026-04-09 19:32:19.804 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/favicon-32x32.png - null null
+2026-04-09 19:32:19.805 +05:00 [INF] [GET] /swagger/favicon-32x32.png — 0.1202ms | Status: 304
+2026-04-09 19:32:19.807 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/favicon-32x32.png - 304 null null 2.9529ms
+2026-04-09 19:32:49.674 +05:00 [INF] Application is shutting down...
+2026-04-09 19:38:35.496 +05:00 [INF] Now listening on: http://localhost:5198
+2026-04-09 19:38:35.528 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-09 19:38:35.529 +05:00 [INF] Hosting environment: Development
+2026-04-09 19:38:35.531 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi
+2026-04-09 19:38:41.422 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 19:38:41.449 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-09 19:38:41.451 +05:00 [INF] [GET] / — 12.7521ms | Status: 404
+2026-04-09 19:38:41.469 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 48.1343ms
+2026-04-09 19:38:41.472 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 19:38:47.374 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 19:38:47.434 +05:00 [INF] [GET] /swagger/index.html — 58.6316ms | Status: 304
+2026-04-09 19:38:47.437 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 304 null null 63.4076ms
+2026-04-09 19:38:47.450 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 19:38:47.451 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 19:38:47.452 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 19:38:47.452 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 19:38:47.452 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 19:38:47.459 +05:00 [INF] [GET] /swagger/index.js — 0.2744ms | Status: 304
+2026-04-09 19:38:47.460 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 304 null null 7.7636ms
+2026-04-09 19:38:47.462 +05:00 [INF] [GET] /swagger/index.css — 7.7265ms | Status: 304
+2026-04-09 19:38:47.462 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 4.5891ms | Status: 304
+2026-04-09 19:38:47.462 +05:00 [INF] [GET] /swagger/swagger-ui.css — 8.1079ms | Status: 304
+2026-04-09 19:38:47.462 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 6.9287ms | Status: 304
+2026-04-09 19:38:47.463 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 304 null null 11.6113ms
+2026-04-09 19:38:47.464 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 304 null null 11.6431ms
+2026-04-09 19:38:47.465 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 304 null null 15.0696ms
+2026-04-09 19:38:47.466 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 304 null null 14.1919ms
+2026-04-09 19:38:47.579 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 19:38:47.646 +05:00 [ERR] Хатогии истисноӣ: GET /swagger/v1/swagger.json
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Rooms/top-booked" for actions - WebApi.Controllers.RoomsController.TopBooked (WebApi), WebApi.Controllers.RoomsController.GetTopBooked (WebApi). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.IteratorSelectIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WebApi.Middleware.ExceptionMiddleWare.InvokeAsync(HttpContext context) in D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi\Middleware\ExceptionMiddleWare.cs:line 15
+2026-04-09 19:38:47.721 +05:00 [INF] [GET] /swagger/v1/swagger.json — 140.4152ms | Status: 500
+2026-04-09 19:38:47.722 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 500 null application/json; charset=utf-8 143.357ms
+2026-04-09 19:42:42.319 +05:00 [INF] Application is shutting down...
+2026-04-09 19:42:46.113 +05:00 [INF] Now listening on: http://localhost:5198
+2026-04-09 19:42:46.147 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-09 19:42:46.149 +05:00 [INF] Hosting environment: Development
+2026-04-09 19:42:46.149 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi
+2026-04-09 19:42:47.838 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 19:42:47.865 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-09 19:42:47.868 +05:00 [INF] [GET] / — 14.0924ms | Status: 404
+2026-04-09 19:42:47.884 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 47.9734ms
+2026-04-09 19:42:47.887 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 19:42:50.594 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 19:42:50.598 +05:00 [INF] [GET] / — 1.3642ms | Status: 404
+2026-04-09 19:42:50.603 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 9.3198ms
+2026-04-09 19:42:50.607 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 19:43:27.387 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 19:43:27.432 +05:00 [INF] [GET] /swagger/index.html — 42.1212ms | Status: 304
+2026-04-09 19:43:27.434 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 304 null null 46.8861ms
+2026-04-09 19:43:27.445 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 19:43:27.446 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 19:43:27.446 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 19:43:27.446 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 19:43:27.446 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 19:43:27.453 +05:00 [INF] [GET] /swagger/index.js — 0.4169ms | Status: 304
+2026-04-09 19:43:27.455 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 304 null null 8.1715ms
+2026-04-09 19:43:27.455 +05:00 [INF] [GET] /swagger/index.css — 6.7967ms | Status: 304
+2026-04-09 19:43:27.455 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 3.7904ms | Status: 304
+2026-04-09 19:43:27.455 +05:00 [INF] [GET] /swagger/swagger-ui.css — 8.2128ms | Status: 304
+2026-04-09 19:43:27.456 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 5.933ms | Status: 304
+2026-04-09 19:43:27.457 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 304 null null 11.6337ms
+2026-04-09 19:43:27.458 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 304 null null 11.6984ms
+2026-04-09 19:43:27.459 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 304 null null 14.3388ms
+2026-04-09 19:43:27.460 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 304 null null 13.3793ms
+2026-04-09 19:43:27.588 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 19:43:27.664 +05:00 [ERR] Хатогии истисноӣ: GET /swagger/v1/swagger.json
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Rooms/top-booked" for actions - WebApi.Controllers.RoomsController.TopBooked (WebApi), WebApi.Controllers.RoomsController.GetTopBooked (WebApi). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.IteratorSelectIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WebApi.Middleware.ExceptionMiddleWare.InvokeAsync(HttpContext context) in D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi\Middleware\ExceptionMiddleWare.cs:line 15
+2026-04-09 19:43:27.710 +05:00 [INF] [GET] /swagger/v1/swagger.json — 121.2581ms | Status: 500
+2026-04-09 19:43:27.714 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 500 null application/json; charset=utf-8 126.8822ms
+2026-04-09 19:45:07.552 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 19:45:07.555 +05:00 [INF] [GET] / — 0.1567ms | Status: 404
+2026-04-09 19:45:07.559 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 6.7141ms
+2026-04-09 19:45:07.562 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 19:45:12.103 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 19:45:12.104 +05:00 [INF] [GET] /swagger/index.html — 0.2752ms | Status: 304
+2026-04-09 19:45:12.106 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 304 null null 3.0604ms
+2026-04-09 19:45:12.114 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 19:45:12.114 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 19:45:12.115 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 19:45:12.116 +05:00 [INF] [GET] /swagger/index.css — 0.1087ms | Status: 304
+2026-04-09 19:45:12.117 +05:00 [INF] [GET] /swagger/swagger-ui.css — 0.099ms | Status: 304
+2026-04-09 19:45:12.119 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 0.0784ms | Status: 304
+2026-04-09 19:45:12.120 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 304 null null 5.861ms
+2026-04-09 19:45:12.121 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 304 null null 6.6779ms
+2026-04-09 19:45:12.123 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 304 null null 8.3232ms
+2026-04-09 19:45:12.126 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 19:45:12.128 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 19:45:12.130 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 0.13ms | Status: 304
+2026-04-09 19:45:12.131 +05:00 [INF] [GET] /swagger/index.js — 0.2995ms | Status: 304
+2026-04-09 19:45:12.132 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 304 null null 5.5158ms
+2026-04-09 19:45:12.134 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 304 null null 5.3339ms
+2026-04-09 19:45:12.202 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 19:45:12.207 +05:00 [ERR] Хатогии истисноӣ: GET /swagger/v1/swagger.json
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Rooms/top-booked" for actions - WebApi.Controllers.RoomsController.TopBooked (WebApi), WebApi.Controllers.RoomsController.GetTopBooked (WebApi). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.IteratorSelectIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at WebApi.Middleware.ExceptionMiddleWare.InvokeAsync(HttpContext context) in D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi\Middleware\ExceptionMiddleWare.cs:line 15
+2026-04-09 19:45:12.210 +05:00 [INF] [GET] /swagger/v1/swagger.json — 6.33ms | Status: 500
+2026-04-09 19:45:12.211 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 500 null application/json; charset=utf-8 8.8559ms
+2026-04-09 19:56:33.843 +05:00 [INF] Application is shutting down...
+2026-04-09 19:56:42.048 +05:00 [INF] Now listening on: http://localhost:5198
+2026-04-09 19:56:42.079 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-09 19:56:42.081 +05:00 [INF] Hosting environment: Development
+2026-04-09 19:56:42.082 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\WebApi
+2026-04-09 19:56:44.271 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 19:56:44.297 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-09 19:56:44.300 +05:00 [INF] [GET] / — 13.1844ms | Status: 404
+2026-04-09 19:56:44.317 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 48.1173ms
+2026-04-09 19:56:44.321 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 19:56:46.841 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/ - null null
+2026-04-09 19:56:46.844 +05:00 [INF] [GET] / — 0.9351ms | Status: 404
+2026-04-09 19:56:46.848 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/ - 404 0 null 7.032ms
+2026-04-09 19:56:46.850 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5198/, Response status code: 404
+2026-04-09 19:56:52.867 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.html - null null
+2026-04-09 19:56:52.907 +05:00 [INF] [GET] /swagger/index.html — 37.5872ms | Status: 304
+2026-04-09 19:56:52.909 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.html - 304 null null 41.8456ms
+2026-04-09 19:56:52.916 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - null null
+2026-04-09 19:56:52.916 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.css - null null
+2026-04-09 19:56:52.916 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - null null
+2026-04-09 19:56:52.924 +05:00 [INF] [GET] /swagger/swagger-ui.css — 5.9252ms | Status: 304
+2026-04-09 19:56:52.924 +05:00 [INF] [GET] /swagger/index.css — 5.017ms | Status: 304
+2026-04-09 19:56:52.925 +05:00 [INF] [GET] /swagger/swagger-ui-bundle.js — 3.8391ms | Status: 304
+2026-04-09 19:56:52.926 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.css - 304 null null 9.9917ms
+2026-04-09 19:56:52.926 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui.css - 304 null null 9.7713ms
+2026-04-09 19:56:52.929 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-bundle.js - 304 null null 12.1816ms
+2026-04-09 19:56:52.934 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-09 19:56:52.934 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/index.js - null null
+2026-04-09 19:56:52.941 +05:00 [INF] [GET] /swagger/swagger-ui-standalone-preset.js — 6.109ms | Status: 304
+2026-04-09 19:56:52.942 +05:00 [INF] [GET] /swagger/index.js — 0.5782ms | Status: 304
+2026-04-09 19:56:52.942 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/swagger-ui-standalone-preset.js - 304 null null 8.7276ms
+2026-04-09 19:56:52.943 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/index.js - 304 null null 8.6099ms
+2026-04-09 19:56:53.015 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - null null
+2026-04-09 19:56:53.091 +05:00 [INF] [GET] /swagger/v1/swagger.json — 75.3094ms | Status: 200
+2026-04-09 19:56:53.095 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 79.7931ms
+2026-04-09 19:57:49.019 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5198/api/Bookings - null null
+2026-04-09 19:57:49.049 +05:00 [INF] Executing endpoint 'WebApi.Controllers.BookingsController.GetAll (WebApi)'
+2026-04-09 19:57:49.066 +05:00 [INF] Route matched with {action = "GetAll", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WebApi.Controllers.BookingsController (WebApi).
+2026-04-09 19:57:51.315 +05:00 [ERR] An error occurred using the connection to database 'HotelDb' on server 'tcp://localhost:5432'.
+2026-04-09 19:57:51.343 +05:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Infrastructure.Data.DataContext'.
+Npgsql.PostgresException (0x80004005): 3D000: ���� ������ "HotelDb" �� ����������
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|209_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: �����
+    SqlState: 3D000
+    MessageText: ���� ������ "HotelDb" �� ����������
+    File: postinit.c
+    Line: 1016
+    Routine: InitPostgres
+Npgsql.PostgresException (0x80004005): 3D000: ���� ������ "HotelDb" �� ����������
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|209_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: �����
+    SqlState: 3D000
+    MessageText: ���� ������ "HotelDb" �� ����������
+    File: postinit.c
+    Line: 1016
+    Routine: InitPostgres
+2026-04-09 19:57:51.357 +05:00 [ERR] Хатогӣ ҳангоми гирифтани бронкуниҳо
+Npgsql.PostgresException (0x80004005): 3D000: ���� ������ "HotelDb" �� ����������
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|209_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Infrastructure.Repositories.BookingRepository.GetAllAsync() in D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\Infrastructure\Repositories\BookingRepository.cs:line 14
+   at Application.Services.BookingService.GetAllAsync() in D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\EXAM_9\Application\Services\BookingService.cs:line 21
+  Exception data:
+    Severity: �����
+    SqlState: 3D000
+    MessageText: ���� ������ "HotelDb" �� ����������
+    File: postinit.c
+    Line: 1016
+    Routine: InitPostgres
+2026-04-09 19:57:51.380 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-04-09 19:57:51.386 +05:00 [INF] Executed action WebApi.Controllers.BookingsController.GetAll (WebApi) in 2316.9274ms
+2026-04-09 19:57:51.388 +05:00 [INF] Executed endpoint 'WebApi.Controllers.BookingsController.GetAll (WebApi)'
+2026-04-09 19:57:51.389 +05:00 [INF] [GET] /api/Bookings — 2341.4734ms | Status: 400
+2026-04-09 19:57:51.398 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5198/api/Bookings - 400 null text/plain; charset=utf-8 2379.3662ms
+2026-04-09 20:01:28.826 +05:00 [INF] Application is shutting down...
